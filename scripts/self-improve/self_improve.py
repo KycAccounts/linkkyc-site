@@ -192,7 +192,8 @@ def collect_pages(root: Path) -> list[Path]:
     # inject HTML into it and corrupt Search Console verification).
     pages = sorted(p for p in root.rglob("*.html")
                    if ".git" not in p.parts and "scripts" not in p.parts
-                   and not (p.parent == root and p.name.startswith("google")))
+                   and not (p.parent == root and p.name.startswith("google"))
+                   and not (p.parent == root and p.name == "404.html"))
     return pages
 
 
