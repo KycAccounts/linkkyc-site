@@ -9,8 +9,8 @@ site:
 content:
   telegram_handle: "@zvccshop1"
   telegram_url: "https://t.me/zvccshop1"
-  expected_products: 16
-  expected_categories: 4
+  expected_products: 66
+  expected_categories: 5
   shared_og_image: "/images/og-image.svg"
   logo_path: "/logo.svg"
   favicon_path: "/favicon.svg"
@@ -23,12 +23,8 @@ limits:
   min_inbound_links_per_product: 3
   min_about_words: 60
 brands:
-  - Binance
-  - Coinbase
-  - Kraken
-  - Bybit
-  - OKX
-  - KuCoin
+  # Exchange names are allowed on this site only (owner order 17 Dec 2026:
+  # top-50 exchange link-verification products). Other brands still banned.
   - PayPal
   - Stripe
   - Wise

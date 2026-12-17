@@ -45,3 +45,11 @@ Owner clarified meaning: link verification for all crypto exchanges — client c
 - Blog: how-kyc-link-verification-works; what-to-send-kyc-link-checklist (old slugs 301 in _redirects, plus old product/category slugs)
 - Pages/sitemap: 28, lastmod 2026-12-17; verify expected_products 16
 - Prices still plan bands, user may adjust.
+
+## Top-50 exchanges 2026-12-17 — 66 products
+Owner order: add top 50 crypto exchanges as link-verification products (list ~/workspace/cloudflare-new/TOP50_EXCHANGES.txt). Added 50 products "<Exchange> KYC Link Verification", slug <exchange>-kyc-link-verification, unique intro/descriptor/FAQ rotation, related-exchange links, unique SVG artwork. Prices by tier: #1-10 $199-299, #11-30 $149-199, #31-50 $99-149, varied, no adjacent identical (plan bands, user may adjust).
+- Total products: 66 (16 service packages + 50 exchanges)
+- New category: categories/exchange-kyc-link-verification/ listing all 50; nav "Top 50 Exchanges" sitewide; homepage featured top 10 + counts updated; new products/index.html listing all 66
+- Pages/sitemap: 80 <loc>, lastmod 2026-12-17
+- verify.py: expected_products 66, expected_categories 5; brand-scan exception for exchange names on this site only (config.yaml + self_improve.py defaults; PayPal/Stripe/Wise/etc. still banned, 0 hits)
+- Verify: Checked 80 pages: 0 issue(s), exit 0. Product depth 404+ words main content.
