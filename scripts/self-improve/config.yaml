@@ -9,7 +9,7 @@ site:
 content:
   telegram_handle: "@zvccshop1"
   telegram_url: "https://t.me/zvccshop1"
-  expected_products: 8
+  expected_products: 16
   expected_categories: 4
   shared_og_image: "/images/og-image.svg"
   logo_path: "/logo.svg"

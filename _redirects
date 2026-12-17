@@ -1,0 +1,15 @@
+/products/express-verified-account/ /products/express-kyc-link-verification/ 301
+/products/standard-kyc-verified-account/ /products/standard-exchange-link-verification/ 301
+/products/aged-verified-account/ /products/aged-account-link-verification/ 301
+/products/verified-business-account/ /products/business-account-link-verification/ 301
+/products/verified-crypto-trading-account/ /products/crypto-trading-link-verification/ 301
+/products/verified-e-wallet-account/ /products/e-wallet-link-verification/ 301
+/products/verified-freelancer-account/ /products/freelancer-platform-link-verification/ 301
+/products/full-verification-bundle/ /products/full-link-verification-bundle/ 301
+/blog/how-fast-verification-handover-works/ /blog/how-kyc-link-verification-works/ 301
+/blog/express-standard-aged-account-guide/ /blog/what-to-send-kyc-link-checklist/ 301
+/categories/everyday-accounts/ /categories/exchange-link-verification/ 301
+/categories/aged-business-accounts/ /categories/express-link-verification/ 301
+/categories/crypto-wallet-accounts/ /categories/advanced-business-verification/ 301
+/categories/freelancer-bundles/ /categories/freelancer-bundle-verification/ 301
+https://www.linkkyc.shop/* https://linkkyc.shop/:splat 301
